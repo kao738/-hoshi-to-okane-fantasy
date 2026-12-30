@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO="/Users/ootakaori/Documents/hoshi-to-okane-fantasy"
+REPO="/Users/ootakaori/Projects/hoshi-to-okane-fantasy"
 
 cd "$REPO" || exit 1
 
